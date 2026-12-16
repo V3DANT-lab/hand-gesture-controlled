@@ -1,0 +1,11 @@
+# Hand Gesture Mouse Control — Python dependencies
+# Tested with Python 3.12 on Ubuntu (X11).
+
+opencv-python==4.11.0.86
+mediapipe==0.10.21
+pyautogui==0.9.54
+python-xlib==0.33
+numpy==1.26.4
+
+# NOTE: mediapipe is pinned to 0.10.x on purpose — MP 1.x removed the
+# legacy mp.solutions.hands API that this app uses.
